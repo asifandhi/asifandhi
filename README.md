@@ -1,5 +1,5 @@
 # 💫 About Me:
-im currently learning 
+
 
 
 # 💻 Tech Stack:
